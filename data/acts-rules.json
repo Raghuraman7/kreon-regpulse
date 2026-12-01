@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-01T10:42:54.250Z",
+  "generatedAt": "2026-12-01T21:41:57.394Z",
   "acts": [
     {
       "id": "act-1",
@@ -38,9 +38,9 @@
       "summary": "Establishes the Reserve Bank of India and provides the statutory framework for the regulation of NBFCs under Chapter III-B, governing registration, reserve funds, and directions.",
       "checkMeta": {
         "amendedSignal": null,
-        "contentHash": "151cf290b9e46ddb6dd8f05b142bf1ac77bc8a66d053926b1ba81600e5a589b9",
+        "contentHash": "fd3dfc47052295b5110df6011cc30758f3cdec9084c1ccc5d28c3d27ee2586dc",
         "sourceLastModified": null,
-        "lastCheckedAt": "2026-11-01T10:40:16.353Z",
+        "lastCheckedAt": "2026-12-01T21:39:23.277Z",
         "lastAmendmentDetectedAt": "2026-08-18T11:50:04.079Z"
       }
     },
@@ -74,7 +74,7 @@
         "amendedSignal": "the Finance Act, 2021 (13 of 2021) w",
         "contentHash": "b792974d549518819454fdc7e5bfbe80c3d008337134ea9fbb5da00566ccb6c1",
         "sourceLastModified": "Tue, 02 Sep 2025 07:40:51 GMT",
-        "lastCheckedAt": "2026-11-01T10:40:19.915Z"
+        "lastCheckedAt": "2026-12-01T21:39:25.429Z"
       }
     },
     {
@@ -90,7 +90,7 @@
         "amendedSignal": null,
         "contentHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
         "sourceLastModified": null,
-        "lastCheckedAt": "2026-11-01T10:40:21.086Z"
+        "lastCheckedAt": "2026-12-01T21:39:25.781Z"
       }
     },
     {
@@ -104,9 +104,9 @@
       "summary": "Governs credit bureaus (CIBIL, Equifax, Experian, CRIF High Mark) in India. Mandates that all lending NBFCs become members of all four CICs and update credit data monthly.",
       "checkMeta": {
         "amendedSignal": null,
-        "contentHash": "7e4f067cc3cf8a549d53bd59203dccbe3fbdb7942de6733cbfdb05e2aec1d2af",
+        "contentHash": "6cb0fd729b4d1e1f7b23e38b0d205b5a2b88762293c1aff5d756ffdbafcfeab6",
         "sourceLastModified": null,
-        "lastCheckedAt": "2026-11-01T10:40:21.984Z",
+        "lastCheckedAt": "2026-12-01T21:39:26.659Z",
         "lastAmendmentDetectedAt": "2026-08-18T11:50:09.342Z"
       }
     },
@@ -139,7 +139,7 @@
         "amendedSignal": null,
         "contentHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
         "sourceLastModified": null,
-        "lastCheckedAt": "2026-11-01T10:41:12.258Z"
+        "lastCheckedAt": "2026-12-01T21:40:16.497Z"
       }
     },
     {
@@ -187,7 +187,7 @@
         "amendedSignal": "the Finance Act, 2021 (13 of 2021) w",
         "contentHash": "4856291ade82cf071894cae44a2697ec73a5da7394c7fb75b894f856d748a6fc",
         "sourceLastModified": "Tue, 02 Sep 2025 07:40:04 GMT",
-        "lastCheckedAt": "2026-11-01T10:42:52.203Z"
+        "lastCheckedAt": "2026-12-01T21:41:56.429Z"
       }
     },
     {
@@ -203,7 +203,7 @@
         "amendedSignal": "the International Financial Services Centres Authority Act, 2019 w",
         "contentHash": "3d0b1918bea6553cc0dd36f697be6cb06a4499f3df4208fc305d9ab60d0cda2b",
         "sourceLastModified": "Tue, 02 Sep 2025 07:42:24 GMT",
-        "lastCheckedAt": "2026-11-01T10:42:54.250Z"
+        "lastCheckedAt": "2026-12-01T21:41:57.394Z"
       }
     }
   ]
