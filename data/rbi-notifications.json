@@ -1,7 +1,27 @@
 {
-  "lastChecked": "2026-12-04T08:09:29.619Z",
+  "lastChecked": "2026-12-04T16:59:04.637Z",
   "count": 100,
   "notifications": [
+    {
+      "id": "rbi-notif-13778",
+      "title": "Reserve Bank of India (Non-resident Investment in Debt Instruments) Directions, 2026",
+      "link": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13778&Mode=0",
+      "pdfUrl": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NT325D84D5ADBC17A44FFB0615FF4731BD2DF.PDF",
+      "date": "Dec 4, 2026",
+      "circularNo": "RBI/2026-27/325",
+      "summary": "Reserve Bank of India (Non-resident Investment in Debt Instruments) Directions, 2026<br/><br/>Please refer to paragraph 3 of the Statement on Developmental and Regulatory Policies announced as part of the Bi-monthly Monetary Policy Statement for 2026-27 dated December 04, 2026, regarding rationalisation of foreign investment in debt instruments. Attention of Authorised Dealer Category-I (AD Category-I) banks is also invited to the Foreign Exchange Management (Debt Instruments) Regulations, 2019 notified vide Notification No. FEMA. 396/2019-RB dated October 17, 2019, as amended from time to time; and the Master Direction - Reserve Bank of India (Non-resident Investment in Debt Instruments) Directions, 2025 dated January 07, 2025, as amended from time to time.<br/><br/>2. At present, investments by Foreign Portfolio Investors (FPIs) in corporate debt securities through the General Route are, inter-alia, subject to:",
+      "detectedAt": "2026-12-04T16:59:03.941Z"
+    },
+    {
+      "id": "rbi-notif-13777",
+      "title": "Penal Interest on shortfall in CRR and SLR requirements - Change in Bank Rate",
+      "link": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13777&Mode=0",
+      "pdfUrl": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NT324A4E0A99BE8F2472B8C90FF984DAF6B59.PDF",
+      "date": "Dec 4, 2026",
+      "circularNo": "RBI/2026-27/324",
+      "summary": "Penal Interest on shortfall in CRR and SLR requirements - Change in Bank Rate<br/><br/>Please refer to our circular DoR.RET.REC.239/12.01.001/2026-27 dated October 07, 2026 on the captioned subject.<br/><br/>2. As announced in the Monetary Policy Statement 2026-27 dated December 04, 2026, the Bank Rate is revised upwards by 50 basis points from 5.75 per cent to 6.25 per cent with immediate effect. Accordingly, all penal interest rates on shortfall in CRR and SLR requirements, which are specifically linked to the Bank Rate, also stand revised as under:",
+      "detectedAt": "2026-12-04T16:59:04.637Z"
+    },
     {
       "id": "rbi-notif-13776",
       "title": "Standing Liquidity Facility for Primary Dealers",
@@ -981,26 +1001,6 @@
       "circularNo": null,
       "summary": "Reserve Bank of India (Non-Banking Financial Companies - Supervisory Returns) Directions, 2026<br/><br/>In exercise of powers conferred under extant provisions of Chapter III-B of the Reserve Bank of India Act, 1934 and Section 6 of the Factoring Regulation Act, 2011, and all other provisions / laws enabling the Reserve Bank of India (‘RBI’) in this regard, RBI being satisfied that it is necessary and expedient in the public interest so to do, hereby, issues Directions hereinafter specified.<br/><br/>A. Short Title and Commencement",
       "detectedAt": "2026-08-25T15:14:14.047Z"
-    },
-    {
-      "id": "rbi-notif-13586",
-      "title": "Reserve Bank of India (Non-Banking Financial Companies – Miscellaneous) Supervisory Directions, 2026",
-      "link": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13586&Mode=0",
-      "pdfUrl": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/467MD9CF8CD4ED6364DEEAB5E2638BC39ABA8.PDF",
-      "date": "Jul 31, 2026",
-      "circularNo": null,
-      "summary": "Reserve Bank of India (Non-Banking Financial Companies – Miscellaneous) Supervisory Directions, 2026<br/><br/>In exercise of the powers conferred under Sections 45-JA, 45-K, 45-L and 45-M of the Reserve Bank of India Act, 1934, Section 3 read with Section 6 and 31A of the Factoring Regulation Act, 2011, and Sections 29A, 30A, 31 and 32 of the National Housing Bank Act, 1987, and all other provisions / laws enabling the Reserve Bank of India (‘RBI’) in this regard, RBI being satisfied that it is necessary and expedient in the public interest so to do, hereby, issues Directions hereinafter specified.<br/><br/>A. Short Title and Commencement",
-      "detectedAt": "2026-08-25T15:14:14.526Z"
-    },
-    {
-      "id": "rbi-notif-13585",
-      "title": "Reserve Bank of India (Non-Banking Financial Companies - Auditor’s Report) Directions, 2026",
-      "link": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13585&Mode=0",
-      "pdfUrl": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/468MDF194492AB28E4600BEA9DFBF8D32CC13.PDF",
-      "date": "Jul 31, 2026",
-      "circularNo": null,
-      "summary": "Reserve Bank of India (Non-Banking Financial Companies - Auditor’s Report) Directions, 2026<br/><br/>In exercise of the powers conferred under sub-section (1A) of Section 45MA of the Reserve Bank of India Act, 1934 (Act 2 of 1934) and of all the powers enabling it in this behalf, and in supersession of the Non-Banking Financial Companies Auditor’s Report (Reserve Bank) Directions, 2016, the Reserve Bank of India (RBI) being satisfied that it is necessary and expedient in public interest so to do, hereby issues the Directions hereinafter specified to every auditor of every non-banking financial company excluding Housing Finance Companies (HFCs).<br/><br/>A. Short Title and Commencement",
-      "detectedAt": "2026-08-25T15:14:15.026Z"
     }
   ],
   "pendingDates": {}
