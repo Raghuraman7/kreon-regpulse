@@ -1,7 +1,17 @@
 {
-  "lastChecked": "2026-12-05T06:00:09.914Z",
+  "lastChecked": "2026-12-05T15:29:17.871Z",
   "count": 100,
   "notifications": [
+    {
+      "id": "rbi-notif-13779",
+      "title": "Reserve Bank of India (Non-resident Investment in Debt Instruments) Directions, 2026",
+      "link": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13779&Mode=0",
+      "pdfUrl": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/481MD0412202608B5237576CB42A1B20F7B2EAD66F3F0.PDF",
+      "date": "Dec 4, 2026",
+      "circularNo": null,
+      "summary": "Reserve Bank of India (Non-resident Investment in Debt Instruments) Directions, 2026<br/><br/>In exercise of the powers conferred under section 6, read with section 47 of the Foreign Exchange Management Act (FEMA), 1999, the Reserve Bank has issued the following regulations to, inter-alia, regulate non-resident investment in debt instruments in India:<br/><br/>(i) Foreign Exchange Management (Permissible Capital Accounts Transactions) Regulations, 2000 notified vide Notification No. FEMA 1/2000-RB dated May 03, 2000, as amended from time to time;",
+      "detectedAt": "2026-12-05T15:29:17.871Z"
+    },
     {
       "id": "rbi-notif-13778",
       "title": "Reserve Bank of India (Non-resident Investment in Debt Instruments) Directions, 2026",
@@ -991,16 +1001,6 @@
       "circularNo": "RBI/2026-27/243",
       "summary": "Reserve Bank of India (Commercial Banks – Interest Rate on Deposits) Third Amendment Directions, 2026<br/><br/>Please refer to the Reserve Bank of India (Commercial Banks – Interest Rate on Deposits) Directions, 2025 (hereinafter referred to as ‘Directions’), dated November 28, 2025 (Updated as on June 17, 2026), wherein temporary withdrawal of the interest rate ceiling on fresh FCNR(B) deposits of 3-5 year tenors and restriction on interest rates on NRE deposits of 3 year and above tenors, including the deposits that are renewed upon maturity, have been provided with effect from June 17, 2026, for the period until September 30, 2026. On a review, it has been decided to amend the date ‘September 30, 2026’ to the date ‘August 31, 2026’ for the aforementioned temporary relaxation.<br/><br/>2. Accordingly, in exercise of the powers conferred by Section 35A of the Banking Regulation Act,1949 and all other laws enabling the Reserve Bank India (RBI) in this regard, the RBI, being satisfied that it is necessary and expedient in public interest so to do, hereby, issues the Amendment Directions hereinafter specified.",
       "detectedAt": "2026-08-25T15:14:13.538Z"
-    },
-    {
-      "id": "rbi-notif-13587",
-      "title": "Reserve Bank of India (Non-Banking Financial Companies - Supervisory Returns) Directions, 2026",
-      "link": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13587&Mode=0",
-      "pdfUrl": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/466MD8895831DD9DF4F4ABD6342045EB4509C.PDF",
-      "date": "Jul 31, 2026",
-      "circularNo": null,
-      "summary": "Reserve Bank of India (Non-Banking Financial Companies - Supervisory Returns) Directions, 2026<br/><br/>In exercise of powers conferred under extant provisions of Chapter III-B of the Reserve Bank of India Act, 1934 and Section 6 of the Factoring Regulation Act, 2011, and all other provisions / laws enabling the Reserve Bank of India (‘RBI’) in this regard, RBI being satisfied that it is necessary and expedient in the public interest so to do, hereby, issues Directions hereinafter specified.<br/><br/>A. Short Title and Commencement",
-      "detectedAt": "2026-08-25T15:14:14.047Z"
     }
   ],
   "pendingDates": {}
