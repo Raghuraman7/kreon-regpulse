@@ -1,7 +1,17 @@
 {
-  "lastChecked": "2026-12-11T03:52:45.929Z",
+  "lastChecked": "2026-12-11T20:27:23.242Z",
   "count": 100,
   "notifications": [
+    {
+      "id": "rbi-notif-13782",
+      "title": "Guidance on Responsible Adoption of Artificial Intelligence (RAAI Guidance) in the Financial Sector, 2026",
+      "link": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13782&Mode=0",
+      "pdfUrl": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NT3279A4EF3511E8347C38CEDAB3E2650DB1A.PDF",
+      "date": "Dec 10, 2026",
+      "circularNo": "RBI/2026-27/327",
+      "summary": "Guidance on Responsible Adoption of Artificial Intelligence (RAAI Guidance) in the Financial Sector, 2026<br/><br/>Unless the context otherwise requires, the following terms carry the meaning set out below. Where applicable, the definitions are aligned with established definitions and terminology used by international SSBs / IOs, including the Organisation for Economic Co-operation and Development (OECD). Given the rapid evolution of AI technologies, the interpretation and application of these terms may be supplemented / refined from time to time.<br/><br/>(1) AI Agent / Agentic AI means an AI system capable of pursuing a defined objective with a degree of autonomy, including by planning or sequencing actions, invoking tools or external systems, adapting actions based on intermediate outcomes, or executing tasks with limited / no human intervention at each individual step.",
+      "detectedAt": "2026-12-11T20:27:23.241Z"
+    },
     {
       "id": "rbi-notif-13785",
       "title": "Reserve Bank of India (Rural Co-operative Banks – Concentration Risk Management) Repeal Directions, 2026",
@@ -991,16 +1001,6 @@
       "circularNo": null,
       "summary": "Reserve Bank of India (Payments Banks - Compliance Function) Directions, 2026<br/><br/>Compliance function is a key element of a bank’s corporate governance framework and an integral part of assurance, alongside internal audit and risk management processes. The principles governing the Compliance function are aligned with the Basel Committee on Banking Supervision framework, adapted to the Indian operating environment, and extend to bank-led Financial Conglomerates for managing group-wide compliance risk. While minimum standards are prescribed, the bank shall organise its Compliance function and prioritise compliance risk management in a manner commensurate with its size, complexity, risk profile, and organisational structure.<br/><br/>In exercise of the powers conferred by Section 35-A of the Banking Regulation Act, 1949, and all other provisions / laws enabling the Reserve Bank of India (‘RBI’) in this regard, RBI being satisfied that it is necessary and expedient in the public interest so to do, hereby, issues Directions hereinafter specified.",
       "detectedAt": "2026-08-25T16:03:01.655Z"
-    },
-    {
-      "id": "rbi-notif-13690",
-      "title": "Reserve Bank of India (Rural Co-operative Banks – Interest Rate on Deposits) Second Amendment Directions, 2026",
-      "link": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13690&Mode=0",
-      "pdfUrl": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/248NT8DDD6A72A6C84370B94BB0E99F102933.PDF",
-      "date": "Aug 25, 2026",
-      "circularNo": "RBI/2026-27/248",
-      "summary": "Reserve Bank of India (Rural Co-operative Banks – Interest Rate on Deposits) Second Amendment Directions, 2026<br/><br/>Please refer to the Reserve Bank of India (Rural Co-operative Banks – Interest Rate on Deposits) Directions, 2025 (hereinafter referred to as ‘Directions’), dated November 28, 2025 (Updated as on June 17, 2026), wherein temporary withdrawal of the interest rate ceiling on fresh FCNR(B) deposits of 3-5 year tenors and restriction on interest rates on NRE deposits of 3 year and above tenors, including the deposits that are renewed upon maturity, have been provided with effect from June 17, 2026, for the period until September 30, 2026. On a review, it has been decided to amend the date ‘September 30, 2026’ to the date ‘August 31, 2026’ for the aforementioned temporary relaxation.<br/><br/>2. Accordingly, in exercise of the powers conferred by Section 35A read with Section 56 of the Banking Regulation Act,1949 and all other laws enabling the Reserve Bank India (RBI) in this regard, the RBI, being satisfied that it is necessary and expedient in public interest so to do, hereby, issues the Amendment Directions hereinafter specified.",
-      "detectedAt": "2026-08-25T15:14:09.391Z"
     }
   ],
   "pendingDates": {}
