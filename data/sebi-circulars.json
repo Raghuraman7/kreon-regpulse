@@ -1,7 +1,17 @@
 {
-  "lastChecked": "2026-12-15T02:45:24.797Z",
-  "count": 30,
+  "lastChecked": "2026-12-15T22:38:04.775Z",
+  "count": 31,
   "circulars": [
+    {
+      "id": "sebi-circ-106293",
+      "link": "https://www.sebi.gov.in/legal/circulars/dec-2026/review-of-periodic-reporting-format-for-credit-rating-agencies_106293.html",
+      "title": "Review of Periodic Reporting format for Credit Rating Agencies",
+      "date": "Dec 15, 2026",
+      "pdfUrl": "https://www.sebi.gov.in/sebi_data/attachdocs/dec-2026/1797338580778.pdf",
+      "department": null,
+      "summary": "Circular issued by SEBI: Review of Periodic Reporting format for Credit Rating Agencies",
+      "detectedAt": "2026-12-15T22:38:04.089Z"
+    },
     {
       "id": "sebi-circ-105839",
       "link": "https://www.sebi.gov.in/legal/circulars/nov-2026/simplification-of-client-on-boarding-and-rationalisation-of-risk-management-framework-at-kyc-registration-agencies_105839.html",
@@ -305,6 +315,7 @@
   ],
   "pendingDates": {},
   "skipped": [
+    "https://www.sebi.gov.in/legal/circulars/dec-2026/rationalisation-and-harmonisation-of-disclosures-relating-to-executive-remuneration-by-amcs_106292.html",
     "https://www.sebi.gov.in/legal/circulars/dec-2026/review-of-framework-related-to-exit-offer-in-case-of-change-in-sponsor-for-reits-_84390.html",
     "https://www.sebi.gov.in/legal/circulars/dec-2026/review-of-threshold-for-unitholder-approval-for-conversion-of-private-listed-invit-into-public-invit-and-review-of-framework-related-to-exit-offer-in-case-of-change-in-sponsor-for-invits_84285.html",
     "https://www.sebi.gov.in/legal/circulars/dec-2026/additional-measures-to-strengthen-business-continuity-plan-bcp-and-disaster-recovery-dr-of-market-infrastructure-institutions-miis-_83903.html",

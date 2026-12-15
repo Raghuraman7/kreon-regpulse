@@ -1,7 +1,17 @@
 {
-  "lastChecked": "2026-12-15T02:45:22.291Z",
+  "lastChecked": "2026-12-15T22:38:02.111Z",
   "count": 100,
   "notifications": [
+    {
+      "id": "rbi-notif-13786",
+      "title": "Swap Facility for FCNR (B) Deposits",
+      "link": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13786&Mode=0",
+      "pdfUrl": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NT3313723A4DBBEFB4284991E7973FA57269F.PDF",
+      "date": "Dec 15, 2026",
+      "circularNo": "RBI/2026-27/331",
+      "summary": "All Authorised Dealer Category-I Banks<br/><br/>Swap Facility for FCNR (B) Deposits<br/><br/>Please refer to the Reserve Bank notification FMOD.MAOG.NO.S-56/01.06016/2026-27 dated June 8, 2026 on the captioned subject.",
+      "detectedAt": "2026-12-15T22:38:02.111Z"
+    },
     {
       "id": "rbi-notif-13782",
       "title": "Guidance on Responsible Adoption of Artificial Intelligence (RAAI Guidance) in the Financial Sector, 2026",
@@ -991,16 +1001,6 @@
       "circularNo": null,
       "summary": "Reserve Bank of India (Small Finance Banks – Miscellaneous) Supervisory Directions, 2026<br/><br/>In exercise of the powers conferred by Section 35-A of the Banking Regulation Act, 1949, and all other provisions / laws enabling the Reserve Bank of India (‘RBI’) in this regard, RBI being satisfied that it is necessary and expedient in the public interest to do so, hereby, issues Directions hereinafter specified.<br/><br/>A. Short Title and Commencement",
       "detectedAt": "2026-08-25T16:03:01.157Z"
-    },
-    {
-      "id": "rbi-notif-13627",
-      "title": "Reserve Bank of India (Payments Banks - Compliance Function) Directions, 2026",
-      "link": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13627&Mode=0",
-      "pdfUrl": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/426MDAC33102EE3FA40DA842AAF54921D76DD.PDF",
-      "date": "Jul 31, 2026",
-      "circularNo": null,
-      "summary": "Reserve Bank of India (Payments Banks - Compliance Function) Directions, 2026<br/><br/>Compliance function is a key element of a bank’s corporate governance framework and an integral part of assurance, alongside internal audit and risk management processes. The principles governing the Compliance function are aligned with the Basel Committee on Banking Supervision framework, adapted to the Indian operating environment, and extend to bank-led Financial Conglomerates for managing group-wide compliance risk. While minimum standards are prescribed, the bank shall organise its Compliance function and prioritise compliance risk management in a manner commensurate with its size, complexity, risk profile, and organisational structure.<br/><br/>In exercise of the powers conferred by Section 35-A of the Banking Regulation Act, 1949, and all other provisions / laws enabling the Reserve Bank of India (‘RBI’) in this regard, RBI being satisfied that it is necessary and expedient in the public interest so to do, hereby, issues Directions hereinafter specified.",
-      "detectedAt": "2026-08-25T16:03:01.655Z"
     }
   ],
   "pendingDates": {}
