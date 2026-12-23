@@ -1,5 +1,5 @@
 {
-  "lastChecked": "2026-12-23T10:56:23.309Z",
+  "lastChecked": "2026-12-23T17:44:50.954Z",
   "count": 31,
   "circulars": [
     {
@@ -315,6 +315,7 @@
   ],
   "pendingDates": {},
   "skipped": [
+    "https://www.sebi.gov.in/legal/circulars/dec-2026/framework-for-deployment-of-funds-by-clearing-corporations_106454.html",
     "https://www.sebi.gov.in/legal/circulars/dec-2026/extension-of-timelines-for-compliance-with-the-implementation-of-separate-business-unit-and-the-revised-half-yearly-report-submission-_106170.html",
     "https://www.sebi.gov.in/legal/circulars/dec-2026/common-advertisement-code-for-specified-sebi-regulated-entities_106360.html",
     "https://www.sebi.gov.in/legal/circulars/dec-2026/framework-for-electronic-gold-receipts-and-standard-operating-procedures-for-providing-vaulting-services-for-bullion-underlying-the-bullion-related-instruments_106309.html",
