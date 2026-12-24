@@ -1,7 +1,27 @@
 {
-  "lastChecked": "2026-12-24T09:50:29.999Z",
+  "lastChecked": "2026-12-24T17:00:55.718Z",
   "count": 100,
   "notifications": [
+    {
+      "id": "rbi-notif-13808",
+      "title": "Reserve Bank of India (Payment Systems – Miscellaneous) Directions, 2026",
+      "link": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13808&Mode=0",
+      "pdfUrl": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/485MD188CA09AFA434EBF9CBB47A64AF8AD38.PDF",
+      "date": "Dec 24, 2026",
+      "circularNo": null,
+      "summary": "Reserve Bank of India (Payment Systems – Miscellaneous) Directions, 2026<br/><br/>In exercise of the powers conferred by Section 18 read with Section 10(2) of the Payment and Settlement Systems (PSS) Act, 2007, the Reserve Bank of India (RBI), being satisfied that it is necessary and expedient in the public interest, hereby consolidates miscellaneous circulars pertaining to payment systems and issues the Directions hereinafter specified.<br/><br/>1. Short Title and Commencement",
+      "detectedAt": "2026-12-24T17:00:55.118Z"
+    },
+    {
+      "id": "rbi-notif-13807",
+      "title": "Reserve Bank of India (Digital Payments – Customer Protection) Directions, 2026",
+      "link": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13807&Mode=0",
+      "pdfUrl": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/484MD241220269420711B02724BCAA0968EF562A3B5BD.PDF",
+      "date": "Dec 24, 2026",
+      "circularNo": null,
+      "summary": "Reserve Bank of India (Digital Payments – Customer Protection) Directions, 2026<br/><br/>In exercise of the powers conferred by Section 18 read with Section 10(2) of the Payment and Settlement Systems (PSS) Act, 2007, the Reserve Bank of India (RBI), being satisfied that it is necessary and expedient in the public interest, hereby consolidates the instructions on customer protection in payment systems and issues the Directions hereinafter specified.<br/><br/>1. Short Title and Commencement",
+      "detectedAt": "2026-12-24T17:00:55.718Z"
+    },
     {
       "id": "rbi-notif-13805",
       "title": "Reserve Bank of India (Asset Reconstruction Companies) Second Amendment Directions, 2026",
@@ -981,26 +1001,6 @@
       "circularNo": "RBI/2026-27/265",
       "summary": "Reserve Bank of India (Local Area Banks - Classification, Valuation, and Operation of Investment Portfolio) Second Amendment Directions, 2026<br/><br/>Please refer to Chapter – IX of Reserve Bank of India (Local Area Banks - Classification, Valuation, and Operation of Investment Portfolio) Directions, 2025, dated November 28, 2025, on fair valuation of investments. In order to ensure clarity and uniform practices in the valuation of units of Infrastructure Investment Trust (InvIT) and Real Estate Investment Trusts (REIT), there is a need to amend the extant instructions.<br/><br/>2. Accordingly, in exercise of the powers conferred by Section 35A of the Banking Regulation Act, 1949 (hereinafter called the Act) and all other laws enabling the Reserve Bank in this regard, the Reserve Bank, being satisfied that it is necessary and expedient in the public interest so to do, hereby, issues the Amendment Directions hereinafter specified.",
       "detectedAt": "2026-09-22T15:42:41.125Z"
-    },
-    {
-      "id": "rbi-notif-13707",
-      "title": "Reserve Bank of India (Commercial Banks - Classification, Valuation, and Operation of Investment Portfolio) Third Amendment Directions, 2026",
-      "link": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13707&Mode=0",
-      "pdfUrl": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NT26408EF9CCC46424A929E01BF357BC7936C.PDF",
-      "date": "Sep 22, 2026",
-      "circularNo": "RBI/2026-27/264",
-      "summary": "Reserve Bank of India (Commercial Banks - Classification, Valuation, and Operation of Investment Portfolio) Third Amendment Directions, 2026<br/><br/>Please refer to Chapter – IX of Reserve Bank of India (Commercial Banks - Classification, Valuation, and Operation of Investment Portfolio) Directions, 2025, dated November 28, 2025, on fair valuation of investments. In order to ensure clarity and uniform practices in the valuation of units of Infrastructure Investment Trust (InvIT) and Real Estate Investment Trusts (REIT), there is a need to amend the extant instructions.<br/><br/>2. Accordingly, in exercise of the powers conferred by Section 35A of the Banking Regulation Act, 1949 (hereinafter called the Act) and all other laws enabling the Reserve Bank in this regard, the Reserve Bank, being satisfied that it is necessary and expedient in the public interest so to do, hereby, issues the Amendment Directions hereinafter specified.",
-      "detectedAt": "2026-09-22T15:42:41.702Z"
-    },
-    {
-      "id": "rbi-notif-13706",
-      "title": "Novation of OTC Derivative Contracts",
-      "link": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13706&Mode=0",
-      "pdfUrl": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NT263695FF625A09A48248840B53359D48063.PDF",
-      "date": "Sep 22, 2026",
-      "circularNo": "RBI/2026-27/263",
-      "summary": "All Eligible Market Participants<br/><br/>Novation of OTC Derivative Contracts<br/><br/>Please refer to the draft Reserve Bank of India (Novation of OTC Derivative Contracts) Directions, 2025, issued vide press release dated July 09, 2025.",
-      "detectedAt": "2026-09-22T11:37:07.536Z"
     }
   ],
   "pendingDates": {}
