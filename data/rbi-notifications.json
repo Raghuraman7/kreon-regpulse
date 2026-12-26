@@ -1,7 +1,17 @@
 {
-  "lastChecked": "2026-12-26T01:46:57.827Z",
+  "lastChecked": "2026-12-26T08:09:21.949Z",
   "count": 100,
   "notifications": [
+    {
+      "id": "rbi-notif-13806",
+      "title": "Reserve Bank of India (Payment Systems – Operational Governance) Directions, 2026",
+      "link": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13806&Mode=0",
+      "pdfUrl": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/483MD234CE71310B5406C882267FD20999F9A.PDF",
+      "date": "Dec 24, 2026",
+      "circularNo": null,
+      "summary": "Reserve Bank of India (Payment Systems – Operational Governance) Directions, 2026<br/><br/>In exercise of the powers conferred by Section 18 read with Section 10(2), Section 23, and Section 24 of the Payment and Settlement Systems (PSS) Act, 2007, the Reserve Bank of India (RBI), being satisfied that it is necessary and expedient in the public interest, hereby consolidates circulars pertaining to payment system operations and issues the Directions hereinafter specified.<br/><br/>1. Short Title and Commencement",
+      "detectedAt": "2026-12-26T08:09:21.949Z"
+    },
     {
       "id": "rbi-notif-13808",
       "title": "Reserve Bank of India (Payment Systems – Miscellaneous) Directions, 2026",
@@ -991,16 +1001,6 @@
       "circularNo": "RBI/2026-27/266",
       "summary": "Reserve Bank of India (Small Finance Banks - Classification, Valuation, and Operation of Investment Portfolio) Second Amendment Directions, 2026<br/><br/>Please refer to Chapter – IX of Reserve Bank of India (Small Finance Banks - Classification, Valuation, and Operation of Investment Portfolio) Directions, 2025, dated November 28, 2025, on fair valuation of investments. In order to ensure clarity and uniform practices in the valuation of units of Infrastructure Investment Trust (InvIT) and Real Estate Investment Trusts (REIT), there is a need to amend the extant instructions.<br/><br/>2. Accordingly, in exercise of the powers conferred by Section 35A of the Banking Regulation Act, 1949 (hereinafter called the Act) and all other laws enabling the Reserve Bank in this regard, the Reserve Bank, being satisfied that it is necessary and expedient in the public interest so to do, hereby, issues the Amendment Directions hereinafter specified.",
       "detectedAt": "2026-09-22T15:42:40.637Z"
-    },
-    {
-      "id": "rbi-notif-13708",
-      "title": "Reserve Bank of India (Local Area Banks - Classification, Valuation, and Operation of Investment Portfolio) Second Amendment Directions, 2026",
-      "link": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13708&Mode=0",
-      "pdfUrl": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NT265E0CD6C792E7548DD945E004BEA0C948C.PDF",
-      "date": "Sep 22, 2026",
-      "circularNo": "RBI/2026-27/265",
-      "summary": "Reserve Bank of India (Local Area Banks - Classification, Valuation, and Operation of Investment Portfolio) Second Amendment Directions, 2026<br/><br/>Please refer to Chapter – IX of Reserve Bank of India (Local Area Banks - Classification, Valuation, and Operation of Investment Portfolio) Directions, 2025, dated November 28, 2025, on fair valuation of investments. In order to ensure clarity and uniform practices in the valuation of units of Infrastructure Investment Trust (InvIT) and Real Estate Investment Trusts (REIT), there is a need to amend the extant instructions.<br/><br/>2. Accordingly, in exercise of the powers conferred by Section 35A of the Banking Regulation Act, 1949 (hereinafter called the Act) and all other laws enabling the Reserve Bank in this regard, the Reserve Bank, being satisfied that it is necessary and expedient in the public interest so to do, hereby, issues the Amendment Directions hereinafter specified.",
-      "detectedAt": "2026-09-22T15:42:41.125Z"
     }
   ],
   "pendingDates": {}
