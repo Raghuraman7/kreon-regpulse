@@ -1,7 +1,17 @@
 {
-  "lastChecked": "2026-12-31T03:53:42.905Z",
+  "lastChecked": "2026-12-31T11:55:37.091Z",
   "count": 100,
   "notifications": [
+    {
+      "id": "rbi-notif-13819",
+      "title": "Centralized Digital Repository of Legacy FC-GPR filings in FIRMS Portal",
+      "link": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13819&Mode=0",
+      "pdfUrl": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NT360B25255E717D74ACE83E554433BD0578A.PDF",
+      "date": "Dec 31, 2026",
+      "circularNo": "RBI/2026-27/360",
+      "summary": "All Category-I Authorised Dealer Banks<br/><br/>Centralized Digital Repository of Legacy FC-GPR filings in FIRMS Portal<br/><br/>Currently, the FC-GPR (Foreign Currency - Gross Provisional Return) records filed by Companies between June 1, 2000 and August 31, 2018 are available in physical form across various Regional Offices (ROs) of RBI or in legacy packages. Any stakeholder desirous of obtaining a copy of the acknowledgement of foreign investment issued during such period is currently required to approach the concerned RO of the RBI to obtain such records.",
+      "detectedAt": "2026-12-31T11:55:37.091Z"
+    },
     {
       "id": "rbi-notif-13818",
       "title": "Reserve Bank of India (Rural Co-operative Banks – Digital Banking Channels Authorisation) Amendment Directions, 2026",
@@ -991,16 +1001,6 @@
       "circularNo": "RBI/2026-27/276",
       "summary": "Reserve Bank of India (Small Finance Banks - Acquisition and Holding of Shares or Voting Rights) Amendment Directions, 2026<br/><br/>The Reserve Bank had issued the Reserve Bank of India (Small Finance Banks – Acquisition and Holding of Shares or Voting Rights) Directions, 2025 (hereinafter referred as the ‘Master Direction’), on November 28, 2025, which mandates that any person seeking to make an initial acquisition of major shareholding in a banking company shall obtain prior approval of the Reserve Bank. Further, where such person’s aggregate shareholding, after the initial acquisition of major shareholding, falls below five percent at any point of time, prior approval of the Reserve Bank shall again be required before any subsequent acquisition of major shareholding. While obtaining prior approval shall continue to be mandatory for initial acquisition of major shareholding in a banking company, based on a review, it has now been decided to grant one-time approval for subsequent acquisitions of major shareholding in the same banking company by mutual funds, insurance companies and pension funds, subject to certain requirements.<br/><br/>2. Accordingly, in exercise of the powers conferred by Sections 12, 12B, and 35A of the Banking Regulation Act, 1949, the Reserve Bank being satisfied that it is necessary and expedient in the public interest so to do, hereby, issues the Amendment Directions hereinafter specified.",
       "detectedAt": "2026-10-01T16:00:20.866Z"
-    },
-    {
-      "id": "rbi-notif-13719",
-      "title": "Reserve Bank of India (Commercial Banks - Acquisition and Holding of Shares or Voting Rights) Amendment Directions, 2026",
-      "link": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13719&Mode=0",
-      "pdfUrl": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NT27591A82040B28E448E9C6F66A9C2855D70.PDF",
-      "date": "Oct 1, 2026",
-      "circularNo": "RBI/2026-27/275",
-      "summary": "Reserve Bank of India (Commercial Banks - Acquisition and Holding of Shares or Voting Rights) Amendment Directions, 2026<br/><br/>The Reserve Bank had issued the Reserve Bank of India (Commercial Banks – Acquisition and Holding of Shares or Voting Rights) Directions, 2025 (hereinafter referred as the ‘Master Direction’), on November 28, 2025, which mandates that any person seeking to make an initial acquisition of major shareholding in a banking company shall obtain prior approval of the Reserve Bank. Further, where such person’s aggregate shareholding, after the initial acquisition of major shareholding, falls below five percent at any point of time, prior approval of the Reserve Bank shall again be required before any subsequent acquisition of major shareholding. While obtaining prior approval shall continue to be mandatory for initial acquisition of major shareholding in a banking company, based on a review, it has now been decided to grant one-time approval for subsequent acquisitions of major shareholding in the same banking company by mutual funds, insurance companies and pension funds, subject to certain requirements.<br/><br/>2. Accordingly, in exercise of the powers conferred by Sections 12, 12B, and 35A of the Banking Regulation Act, 1949, the Reserve Bank being satisfied that it is necessary and expedient in the public interest so to do, hereby, issues the Amendment Directions hereinafter specified.",
-      "detectedAt": "2026-10-01T16:00:21.301Z"
     }
   ],
   "pendingDates": {}
