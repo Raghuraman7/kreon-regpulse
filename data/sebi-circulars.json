@@ -1,5 +1,5 @@
 {
-  "lastChecked": "2027-01-01T07:54:00.484Z",
+  "lastChecked": "2027-01-01T16:21:18.580Z",
   "count": 31,
   "circulars": [
     {
@@ -315,6 +315,7 @@
   ],
   "pendingDates": {},
   "skipped": [
+    "https://www.sebi.gov.in/legal/circulars/jan-2027/removal-of-additional-disclosure-framework_106609.html",
     "https://www.sebi.gov.in/legal/circulars/dec-2026/advertisement-code-for-online-bond-platform-providers-obpps-_106527.html",
     "https://www.sebi.gov.in/legal/circulars/dec-2026/framework-for-deployment-of-funds-by-clearing-corporations_106454.html",
     "https://www.sebi.gov.in/legal/circulars/dec-2026/extension-of-timelines-for-compliance-with-the-implementation-of-separate-business-unit-and-the-revised-half-yearly-report-submission-_106170.html",
